@@ -1,0 +1,40 @@
+{
+	# Caddy global options
+	admin off
+	email mishaevans253@gmail.com
+}
+
+mishaevans.com {
+	root * C:\sites\mishaevans
+	encode gzip zstd
+
+	# API goes to the Node backend
+	handle /api/* {
+		reverse_proxy 127.0.0.1:8080
+	}
+
+	# Everything else is static files served from the repo
+	handle {
+		try_files {path} {path}/ /index.html
+		file_server
+	}
+
+	# Security headers
+	header {
+		Strict-Transport-Security "max-age=31536000"
+		X-Content-Type-Options "nosniff"
+		Referrer-Policy "strict-origin-when-cross-origin"
+		-Server
+	}
+
+	log {
+		output file C:\sites\mishaevans\caddy.log {
+			roll_size 10mb
+			roll_keep 5
+		}
+	}
+}
+
+www.mishaevans.com {
+	redir https://mishaevans.com{uri} permanent
+}
