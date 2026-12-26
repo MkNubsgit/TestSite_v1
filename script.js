@@ -8,7 +8,7 @@
     return "dark";
   }
   function render() {
-    btn.textContent = current() === "dark" ? "☀" : "☾";
+    btn.textContent = current();
   }
   function set(t) {
     document.documentElement.setAttribute("data-theme", t);
