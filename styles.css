@@ -127,6 +127,18 @@ h2 { margin: 1.4em 0 0.6em; }
 .centered { text-align: center; }
 .muted { color: var(--muted); }
 
+.align-right { float: right; }
+.site-logo {
+  margin: 0 0 1em 1em;
+  image-rendering: auto;
+  image-rendering: crisp-edges;
+  image-rendering: pixelated;
+  image-rendering: -webkit-optimize-contrast;
+  -ms-interpolation-mode: nearest-neighbor;
+  max-width: 40%;
+  height: auto;
+}
+
 /* About */
 .about { margin: 1.5em 0; }
 .about h2 { margin-top: 0; }
