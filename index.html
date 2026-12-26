@@ -20,18 +20,13 @@
     </script>
   </head>
 
-  <!--ABOUT ME SECTION-->
-
   <body>
     <button type="button" id="theme-toggle" class="theme-toggle"
       aria-label="Toggle theme"></button>
     <main>
       <header>
         <h1>Misha Evans</h1>
-        <p class="role">RVCC 2026 | Rutgers (Projected) 2027-2028 <br> 22 -
-          she/her -
-          🏳️‍⚧️ rights!
-        </p>
+        <p class="role">22 - she/her - 🏳️‍⚧️ rights!</p>
         <ul class="socials">
           <li><a href="https://github.com/MkNubsgit" target="_blank"
               rel="noopener me">GitHub</a></li>
@@ -51,30 +46,70 @@
         </ul>
       </header>
 
-      </section>
       <!--About Me SECTION-->
       <section>
         <h2>About Me</h2>
-
         <article>
           <header class="entry-head">
             <h3>They aren't ready for my greatness</h3>
           </header>
           <p class="where"></p>
         </article>
-
-
       </section>
 
-      <!--BUTTON SECTION-->
-      <section class="site-button-section">
-        <img src="button.png" alt="mk nubs — mishaevans.com" width="88" height="31" class="site-button" />
-        <p class="snippet-label">grab the code:</p>
-        <pre class="snippet"><code>&lt;a href="https://mishaevans.com"&gt;&lt;img src="https://mishaevans.com/button.png" alt="mk nubs" width="88" height="31"&gt;&lt;/a&gt;</code></pre>
-        <button type="button" class="copy" data-copy='<a href="https://mishaevans.com"><img src="https://mishaevans.com/button.png" alt="mk nubs" width="88" height="31"></a>' aria-label="Copy button HTML">Copy HTML</button>
-      </section>
+      <!--BLOG SECTION-->
+      <section class="blog">
+        <h2>Blog</h2>
+        <div class="tabs" role="tablist" aria-label="Blog posts">
+          <button type="button" role="tab" class="tab" data-tab="post-1" aria-selected="true" aria-controls="post-1" id="tab-post-1">First post</button>
+          <button type="button" role="tab" class="tab" data-tab="post-2" aria-selected="false" aria-controls="post-2" id="tab-post-2" tabindex="-1">Second post</button>
+          <button type="button" role="tab" class="tab" data-tab="post-3" aria-selected="false" aria-controls="post-3" id="tab-post-3" tabindex="-1">Third post</button>
+        </div>
 
+        <article id="post-1" class="tab-panel" role="tabpanel" aria-labelledby="tab-post-1">
+          <header class="entry-head">
+            <h3>First post</h3>
+            <span class="when">YYYY-MM-DD</span>
+          </header>
+          <div class="post-body">
+            <p>Write your first post here. You can mix text, images, and video.</p>
+          </div>
+        </article>
+
+        <article id="post-2" class="tab-panel" role="tabpanel" aria-labelledby="tab-post-2" hidden>
+          <header class="entry-head">
+            <h3>Second post</h3>
+            <span class="when">YYYY-MM-DD</span>
+          </header>
+          <div class="post-body">
+            <p>Second post placeholder.</p>
+          </div>
+        </article>
+
+        <article id="post-3" class="tab-panel" role="tabpanel" aria-labelledby="tab-post-3" hidden>
+          <header class="entry-head">
+            <h3>Third post</h3>
+            <span class="when">YYYY-MM-DD</span>
+          </header>
+          <div class="post-body">
+            <p>Third post placeholder.</p>
+          </div>
+        </article>
+      </section>
     </main>
+
+    <!--FOOTER-->
+    <footer class="site-footer">
+      <details class="buttons-collapse">
+        <summary>steal my buttons!</summary>
+        <div class="buttons-collapse-body">
+          <img src="button.png" alt="mk nubs — mishaevans.com" width="88" height="31" class="site-button" />
+          <p class="snippet-label">grab the code:</p>
+          <pre class="snippet"><code>&lt;a href="https://mishaevans.com"&gt;&lt;img src="https://mishaevans.com/button.png" alt="mk nubs" width="88" height="31"&gt;&lt;/a&gt;</code></pre>
+          <button type="button" class="copy" data-copy='<a href="https://mishaevans.com"><img src="https://mishaevans.com/button.png" alt="mk nubs" width="88" height="31"></a>' aria-label="Copy button HTML">Copy HTML</button>
+        </div>
+      </details>
+    </footer>
 
     <script src="script.js"></script>
   </body>
