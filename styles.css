@@ -204,9 +204,12 @@ article ul li { margin-bottom: 2px; }
 
 .site-button {
   display: inline-block;
-  image-rendering: pixelated;
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: -moz-crisp-edges;
   image-rendering: crisp-edges;
-  border: 1px solid var(--rule);
+  image-rendering: pixelated;
+  -ms-interpolation-mode: nearest-neighbor;
+  border: 0;
   vertical-align: middle;
 }
 
