@@ -210,6 +210,28 @@ article ul li { margin-bottom: 2px; }
   vertical-align: middle;
 }
 
+.snippet-label {
+  color: var(--muted);
+  font-size: 0.85rem;
+  margin: 16px 0 6px;
+}
+.snippet {
+  margin: 0 0 8px;
+  padding: 10px 12px;
+  border: 1px dashed var(--rule);
+  background: var(--bg);
+  color: var(--fg);
+  font-size: 0.82rem;
+  overflow-x: auto;
+  white-space: pre;
+}
+.snippet code {
+  font: inherit;
+  color: inherit;
+  background: none;
+  padding: 0;
+}
+
 @media print {
   .theme-toggle { display: none; }
   main { padding: 0; max-width: none; }
