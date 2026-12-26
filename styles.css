@@ -38,7 +38,7 @@ html, body {
   padding: 0;
   background: var(--bg);
   color: var(--fg);
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-family: ui-monospace, "Cascadia Code", "Fira Code", Menlo, Consolas, "Courier New", monospace;
   line-height: 1.55;
   -webkit-font-smoothing: antialiased;
 }
@@ -127,7 +127,7 @@ h1 {
 section {
   margin-top: 40px;
   padding-top: 24px;
-  border-top: 1px solid var(--rule);
+  border-top: 1px dashed var(--rule);
 }
 
 h2 {
@@ -188,8 +188,8 @@ article ul li { margin-bottom: 2px; }
   right: 16px;
   width: 32px;
   height: 32px;
-  border-radius: 999px;
-  border: 1px solid var(--rule);
+  border-radius: 0;
+  border: 2px solid var(--rule);
   background: var(--bg);
   color: var(--fg);
   cursor: pointer;
@@ -201,6 +201,14 @@ article ul li { margin-bottom: 2px; }
   justify-content: center;
 }
 .theme-toggle:hover { border-color: var(--fg); }
+
+.site-button {
+  display: inline-block;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  border: 1px solid var(--rule);
+  vertical-align: middle;
+}
 
 @media print {
   .theme-toggle { display: none; }
