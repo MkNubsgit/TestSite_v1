@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Misha Evans</title>
+    <link>https://mishaevans.com/</link>
+    <description>Posts from Misha Evans</description>
+    <language>en-us</language>
+    <atom:link href="https://mishaevans.com/rss.xml" rel="self" type="application/rss+xml" />
+
+    <!--
+      To add a post: copy one of the <item> blocks below and change the
+      title, pubDate, guid, and description. Date format is RFC 822:
+          Sat, 26 Dec 2026 12:00:00 +0000
+      You can put any HTML inside the <description> CDATA block, including
+      <img src="...">, <video src="..." controls></video>, and <iframe>.
+      Drop image/video files anywhere in the repo (e.g. media/photo.jpg)
+      and reference them with the path, e.g. "media/photo.jpg".
+      Newest post first.
+    -->
+
+    <item>
+      <title>First post</title>
+      <link>https://mishaevans.com/#first-post</link>
+      <guid isPermaLink="false">first-post</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[
+        <p>Hello! This is the first post on my new blog.</p>
+        <p>You can put text, images, and video in here. For example:</p>
+        <p><em>(edit rss.xml to replace this with real content)</em></p>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>Second post</title>
+      <link>https://mishaevans.com/#second-post</link>
+      <guid isPermaLink="false">second-post</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[
+        <p>Placeholder second post.</p>
+      ]]></description>
+    </item>
+
+  </channel>
+</rss>
