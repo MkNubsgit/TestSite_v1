@@ -83,6 +83,13 @@ document.querySelectorAll(".copy").forEach((btn) => {
         return { title, date, guid, desc };
       });
 
+      // Newest first; items without a valid pubDate fall to the end, keeping their XML order.
+      posts.sort((a, b) => {
+        const av = a.date && !isNaN(a.date) ? a.date.getTime() : -Infinity;
+        const bv = b.date && !isNaN(b.date) ? b.date.getTime() : -Infinity;
+        return bv - av;
+      });
+
       posts.forEach((p, i) => {
         const tr = document.createElement("tr");
         const tdTitle = document.createElement("td");
