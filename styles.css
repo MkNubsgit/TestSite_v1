@@ -128,15 +128,22 @@ h2 { margin: 1.4em 0 0.6em; }
 .muted { color: var(--muted); }
 
 .align-right { float: right; }
+
+header { position: relative; }
 .site-logo {
-  margin: 0 0 1em 1em;
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 200px;
+  height: auto;
   image-rendering: auto;
   image-rendering: crisp-edges;
   image-rendering: pixelated;
   image-rendering: -webkit-optimize-contrast;
   -ms-interpolation-mode: nearest-neighbor;
-  max-width: 40%;
-  height: auto;
+}
+@media (max-width: 600px) {
+  .site-logo { width: 120px; }
 }
 
 /* About */
