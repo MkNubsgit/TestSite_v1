@@ -1,0 +1,17 @@
+# Node
+server/node_modules/
+node_modules/
+
+# Editor runtime data (contains hashed password + session key)
+server/data/
+
+# Caddy runtime
+caddy.log
+caddy.log.*
+
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# Editor backups
+*.bak
